@@ -171,7 +171,7 @@
 		(property "Value" "5.1k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "db10818b-7d5d-4f67-ad8f-1051374fa8ec")
 			(effects
 				(font
@@ -331,7 +331,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "1a2b678b-5583-4e7d-aac6-6f06d46541cc")
 			(effects
 				(font
@@ -493,7 +493,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "772d1c6e-a21e-4fb5-9493-f1adb61d3aa6")
 			(effects
 				(font
@@ -653,7 +653,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "6b077f81-0a74-43b8-8358-eab872dc588e")
 			(effects
 				(font
@@ -815,7 +815,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "35f664ee-0e36-4c5a-9aaa-a903a83a1861")
 			(effects
 				(font
@@ -933,7 +933,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "52a5f8e1-f6d2-4491-a969-fb7a8bd80c9d")
 			(effects
 				(font
@@ -1093,7 +1093,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "1fe2b2c4-bde0-4d06-91e8-cfb901ced813")
 			(effects
 				(font
@@ -1253,7 +1253,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "b5082fa8-fbfc-4aff-934c-1d05fa616deb")
 			(effects
 				(font
@@ -1413,7 +1413,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "30f2fcec-9766-47fb-893f-f694de8f24b8")
 			(effects
 				(font
@@ -2380,7 +2380,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "1136d2ed-8977-4ad9-9e22-06415026a2cc")
 			(effects
 				(font
@@ -2540,7 +2540,7 @@
 		(property "Value" "5.1k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "4e18f4c2-efef-4764-b979-180309f5d095")
 			(effects
 				(font
@@ -2700,7 +2700,7 @@
 		(property "Value" "SW_Push"
 			(at 0 3.5 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "a20ea349-dc11-46ce-a479-ccecec36daea")
 			(effects
 				(font
@@ -3001,7 +3001,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "549110b9-ea27-4102-ad4f-a10bbfe58d54")
 			(effects
 				(font
@@ -3161,7 +3161,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "7a30514d-401f-41c2-8f92-5c2362d93fb8")
 			(effects
 				(font
@@ -3331,7 +3331,7 @@
 		(property "Value" "Fiducial"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "11e3ea2f-b25e-4926-ab0b-dc82322a630c")
 			(effects
 				(font
@@ -3450,7 +3450,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "e80ee7cf-017c-460d-bc28-8dfb1403816b")
 			(effects
 				(font
@@ -3610,7 +3610,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "7b30ef28-6c5b-4c4e-ae26-18246410bd86")
 			(effects
 				(font
@@ -3772,7 +3772,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "709d9c84-c3b2-4e51-a0d4-8c11cd842b7f")
 			(effects
 				(font
@@ -3942,7 +3942,7 @@
 		(property "Value" "BLM18HE152SN1D"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "2a5669c9-5d8e-4fcb-9d0d-6855eaddd1ff")
 			(effects
 				(font
@@ -4262,7 +4262,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "07499a5f-20cf-49e8-bfdd-9b5bb56b0bd1")
 			(effects
 				(font
@@ -4380,7 +4380,7 @@
 		(property "Value" "BLM18HE152SN1D"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "1ad30705-0ad5-49e4-8716-967267561f0e")
 			(effects
 				(font
@@ -4540,7 +4540,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "01150907-d603-4192-95bc-fa43bdc807b7")
 			(effects
 				(font
@@ -4710,7 +4710,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "3acc6e76-f53d-43cf-821c-5ca623366c0c")
 			(effects
 				(font
@@ -5031,7 +5031,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "164eb448-3306-4d76-8b57-44907637a896")
 			(effects
 				(font
@@ -5191,7 +5191,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "f885bb99-9176-48b7-9fca-9d06aab6e608")
 			(effects
 				(font
@@ -5351,7 +5351,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "68c0f5d8-a2f6-4e2e-82b2-2c1be340b114")
 			(effects
 				(font
@@ -5513,7 +5513,7 @@
 		(property "Value" "Fiducial"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "728c7752-5cf5-4975-9ad0-7b3e541e6583")
 			(effects
 				(font
@@ -5801,7 +5801,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "7893cde1-ddf0-4f7a-8a89-6f133e5121a3")
 			(effects
 				(font
@@ -5963,7 +5963,7 @@
 		(property "Value" "LED_ARGB"
 			(at 0 2.25 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "b20cdb5e-b863-484e-854b-3e3c9180e13f")
 			(effects
 				(font
@@ -6158,7 +6158,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "afa1182d-ec06-46b8-b072-6e510d7a0d90")
 			(effects
 				(font
@@ -6328,7 +6328,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "48aa9741-1af3-41b7-853f-0e020442b3c5")
 			(effects
 				(font
@@ -6446,7 +6446,7 @@
 		(property "Value" "93LC56BT-I/OT"
 			(at 0 3.4 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "c3e43e24-1313-4d94-95ff-6da29cfdbcfb")
 			(effects
 				(font
@@ -6824,7 +6824,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "28184928-206c-4ff3-8130-ca9e15266552")
 			(effects
 				(font
@@ -6984,7 +6984,7 @@
 		(property "Value" "TLV75712PDBV"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "e0d8ace9-c90f-4c08-8c7c-bd235c614566")
 			(effects
 				(font
@@ -7388,7 +7388,7 @@
 		(property "Value" "USBLC6-2SC6"
 			(at 0 2.4 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "9219f8a1-600b-4c23-8c2a-56c2c97fb72f")
 			(effects
 				(font
@@ -7752,7 +7752,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "5a7d37b8-843d-4629-9912-5d3b26c3f060")
 			(effects
 				(font
@@ -7922,7 +7922,7 @@
 		(property "Value" "Conn_02x12_Odd_Even"
 			(at 1.27 30.32 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "ad5e1776-195d-4ee5-aebc-4f1b83f31d00")
 			(effects
 				(font
@@ -8430,7 +8430,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "bb87e9df-1ac8-42cb-96f1-001c5cfcdb0d")
 			(effects
 				(font
@@ -8592,7 +8592,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "f5914190-2e00-4faa-91ab-49aa4425c1d4")
 			(effects
 				(font
@@ -8913,7 +8913,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "7a31a32f-473b-4638-8ea0-d4b792c76f3c")
 			(effects
 				(font
@@ -9083,7 +9083,7 @@
 		(property "Value" "MountingHole"
 			(at 0 4.15 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "5d5cfdcd-eee0-40dc-8b48-c126c817e2b7")
 			(effects
 				(font
@@ -9201,7 +9201,7 @@
 		(property "Value" "Fiducial"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "82dd3f3c-ec48-41f7-b757-a1dbf25e23f7")
 			(effects
 				(font
@@ -9320,7 +9320,7 @@
 		(property "Value" "2.2k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "04e8fc30-d839-48af-9cce-7e48cf96dffc")
 			(effects
 				(font
@@ -9480,7 +9480,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "ff65c8ca-ec76-4a77-99d0-e6c7442bf279")
 			(effects
 				(font
@@ -9640,7 +9640,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "d7aaa141-0263-409b-a76b-cc9a694885b8")
 			(effects
 				(font
@@ -9800,7 +9800,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "6187c181-a095-480c-a1d2-3f5f7e2c2e96")
 			(effects
 				(font
@@ -9962,7 +9962,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "f6593773-4032-4c0a-aae0-d2bfdc7a2b9a")
 			(effects
 				(font
@@ -10122,7 +10122,7 @@
 		(property "Value" "22"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "6c061ad4-d2e5-4421-aa57-fb5dd7d707d4")
 			(effects
 				(font
@@ -10282,7 +10282,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "506dd7fa-0cd3-4529-8de8-30f8f2990b64")
 			(effects
 				(font
@@ -10613,7 +10613,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "e75f5830-a8e8-468f-92d9-8d02d93b1a6c")
 			(effects
 				(font
@@ -10775,7 +10775,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 135)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "abcb8b1d-8727-4a10-b423-9b9232db1cb1")
 			(effects
 				(font
@@ -10937,7 +10937,7 @@
 		(property "Value" "BLM18HE152SN1D"
 			(at 0 1.43 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "4bcbe9f1-f73f-4f14-8e5b-d93e00533e95")
 			(effects
 				(font
@@ -11097,7 +11097,7 @@
 		(property "Value" "TLV75733PDBV"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "483f0ab4-1413-4bea-ac10-92d0c46861d2")
 			(effects
 				(font
@@ -11501,7 +11501,7 @@
 		(property "Value" "22"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "728154c2-1eda-419b-82c2-3bd2a5f589f8")
 			(effects
 				(font
@@ -11661,7 +11661,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "22f06e99-2971-4fca-88ea-2e5d82f2f854")
 			(effects
 				(font
@@ -12959,7 +12959,7 @@
 		(property "Value" "1k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "74bc0a1a-7353-4cff-acad-55f4847d8b18")
 			(effects
 				(font
@@ -13121,7 +13121,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "2d088d2b-d5cc-4ecc-95f5-968013e43b93")
 			(effects
 				(font
@@ -13281,7 +13281,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "8645f0a0-d908-47a7-94b6-ba6410679d0f")
 			(effects
 				(font
@@ -13441,7 +13441,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "4f6ff882-f84d-49f0-8214-1ac6fc22dc14")
 			(effects
 				(font
@@ -13601,7 +13601,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "d37e89cb-ad11-458b-b163-a9192788ffad")
 			(effects
 				(font
@@ -13771,7 +13771,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "31a75180-d125-4069-a329-9255b0a70cbb")
 			(effects
 				(font
@@ -15108,7 +15108,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 135)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "14225ec2-6e51-457b-8ef8-ffcf6fb752b0")
 			(effects
 				(font
@@ -15270,7 +15270,7 @@
 		(property "Value" "FT232H"
 			(at 0 5.85 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "3fc4cd51-21aa-44c1-b24a-e2387965dad6")
 			(effects
 				(font
@@ -16158,7 +16158,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "dfaaa593-2315-4924-9528-16f9a3ac54ed")
 			(effects
 				(font
@@ -16328,7 +16328,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "f584ae25-c521-4962-a99e-4dcb5101dba5")
 			(effects
 				(font
@@ -16498,7 +16498,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "77dde4fb-277d-4bce-96d1-70880124c450")
 			(effects
 				(font
@@ -16660,7 +16660,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "bb7753f2-d4ae-4f18-8291-19d377b4681f")
 			(effects
 				(font
@@ -16820,7 +16820,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "fe8f79f8-44aa-440a-9273-230bec5945f0")
 			(effects
 				(font
@@ -16983,7 +16983,6 @@
 		(property "Value" "74AUC2G240"
 			(at 0 2.450001 0)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "a9fe6333-7c82-4430-8979-866cfa84af26")
 			(effects
 				(font
@@ -17370,7 +17369,7 @@
 		(property "Value" "100"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "91210908-63d5-4915-8f0b-97d0d7953e97")
 			(effects
 				(font
@@ -17532,7 +17531,7 @@
 		(property "Value" "W25Q128JVS"
 			(at 0 3.599999 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "197f9f5d-c26b-4056-a489-49a162bdc020")
 			(effects
 				(font
@@ -17916,7 +17915,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "5a87ce60-99e1-4550-af76-03574a1a2b4b")
 			(effects
 				(font
@@ -18078,7 +18077,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "53c82d2a-fc11-40d3-a9b6-e61dfd967774")
 			(effects
 				(font
@@ -18240,7 +18239,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "63ec404c-a803-4ec9-8656-30cdc5f92b76")
 			(effects
 				(font
@@ -18410,7 +18409,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 135)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "fd69f39f-a5e5-4ed5-8549-db71f8d1e743")
 			(effects
 				(font
@@ -18572,7 +18571,7 @@
 		(property "Value" "0"
 			(at 0 1.17 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "26c7f90c-fe33-4d59-8965-2f0c095cd0ff")
 			(effects
 				(font
@@ -18734,7 +18733,7 @@
 		(property "Value" "Fiducial"
 			(at 0 1.45 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "5601347d-310a-43b1-b324-161a3f6c008e")
 			(effects
 				(font
@@ -18853,7 +18852,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "b2e609c3-a65d-40bf-ac7d-78c78944230f")
 			(effects
 				(font
@@ -19183,7 +19182,7 @@
 		(property "Value" "TLV75725PDBV"
 			(at 0 2.4 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "35b40d49-3630-48c3-a8d6-53e6ca1c9ba9")
 			(effects
 				(font
@@ -19587,7 +19586,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "4d0b6fce-345f-4ad0-9a45-4f5a0fe0f7f0")
 			(effects
 				(font
@@ -19745,10 +19744,9 @@
 				)
 			)
 		)
-		(property "Value" "SG-210STF"
+		(property "Value" "SG-210STF 12MHz"
 			(at 0 2.2 90)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "606bc7af-b5a7-4188-81af-5df96315b390")
 			(effects
 				(font
@@ -19932,7 +19930,7 @@
 		(property "Value" "GREEN"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "cb5bc30f-b219-4ead-b229-ae71a78029ad")
 			(effects
 				(font
@@ -20120,7 +20118,7 @@
 		(property "Value" "Conn_02x12_Odd_Even"
 			(at 1.27 30.32 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "763ecb93-2e69-410e-b278-4f975aa278f8")
 			(effects
 				(font
@@ -20628,7 +20626,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "bace49c6-6cbb-448b-8003-5d08f5ef695a")
 			(effects
 				(font
@@ -20788,7 +20786,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "4ed09b81-616e-47ba-b8f3-c484d794c39a")
 			(effects
 				(font
@@ -20948,7 +20946,7 @@
 		(property "Value" "12k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "5201f32c-a282-4006-96a9-5c54045b0e61")
 			(effects
 				(font
@@ -21108,7 +21106,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "6c942bbe-835a-46d7-8cb9-0875547cc5d3")
 			(effects
 				(font
@@ -21268,7 +21266,7 @@
 		(property "Value" "TestPoint"
 			(at 0 1.55 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "9a67a387-60ad-4b70-b140-8fcb3712e63a")
 			(effects
 				(font
@@ -21438,7 +21436,7 @@
 		(property "Value" "10k"
 			(at 0 1.17 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "9d7388f9-bade-4ffe-a8d7-04107ae85c1c")
 			(effects
 				(font
@@ -21598,7 +21596,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 90)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "2645afd8-10d0-481a-a8f3-7ceb875916a9")
 			(effects
 				(font
@@ -21758,7 +21756,6 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "c5a66ce4-fb52-46f2-ad3a-47e80888f4b5")
 			(effects
 				(font
@@ -21920,7 +21917,7 @@
 		(property "Value" "0.1uF"
 			(at 0 1.16 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "0e28078b-4d8f-4b18-8236-3db986268b4e")
 			(effects
 				(font
@@ -22080,7 +22077,7 @@
 		(property "Value" "10uF"
 			(at 0 1.16 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "2e12a0ff-8807-4367-9838-45bb9551b9c6")
 			(effects
 				(font
@@ -22242,7 +22239,7 @@
 		(property "Value" "0R"
 			(at 0 1.17 45)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "f1b8b400-413b-40b5-a780-0f26601ab0c0")
 			(effects
 				(font
@@ -22404,7 +22401,7 @@
 		(property "Value" "USB_C_Receptacle_USB2.0_14P"
 			(at 0 5.1 0)
 			(layer "F.Fab")
-			(hide yes)
+			(hide no)
 			(uuid "11912173-34c9-4a53-bac4-b46a0d0ecfbc")
 			(effects
 				(font
